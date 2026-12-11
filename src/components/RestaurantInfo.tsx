@@ -1,11 +1,14 @@
 import FadeIn from "@/components/FadeIn";
 import {
   addOns,
+  appetizers,
+  beverages,
   business,
   desserts,
   fullAddress,
   menuNotes,
   ramen,
+  riceBowls,
   type MenuItem,
 } from "@/lib/business";
 
@@ -83,12 +86,23 @@ export default function RestaurantInfo() {
             </p>
           </FadeIn>
           <div className="mt-12 grid gap-12 md:grid-cols-2">
-            <FadeIn>
-              <Group title="Ramen" items={ramen} />
-            </FadeIn>
             <div className="flex flex-col gap-12">
               <FadeIn>
+                <Group title="Ramen" items={ramen} />
+              </FadeIn>
+              <FadeIn>
                 <Group title="Add-ons" items={addOns} />
+              </FadeIn>
+            </div>
+            <div className="flex flex-col gap-12">
+              <FadeIn>
+                <Group title="Appetizers" items={appetizers} />
+              </FadeIn>
+              <FadeIn>
+                <Group title="Rice Bowls" items={riceBowls} />
+              </FadeIn>
+              <FadeIn>
+                <Group title="Beverages" items={beverages} />
               </FadeIn>
               <FadeIn>
                 <Group title="Desserts" items={desserts} />
